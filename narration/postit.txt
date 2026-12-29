@@ -1,7 +1,10 @@
-Every internship application asks you the same questions. This is Post It.
-It checks for new listings, and puts the ones that fit you best on top.
-When a form asks something new, you answer it once. Post It remembers it for every other job.
-Or let it answer from your own info. If it isn't sure, it asks you first.
-Then you pick the jobs. Post It does the typing, and stops whenever a form needs a real person.
-Everything you've sent stays in one place, so you know who to follow up with.
-Post It. Less typing, more time for the applications that matter.
+Every application asks you the same questions. Post It answers them once.
+Your best matches come first. One tap starts the whole batch, so there are no tabs to open and nothing to retype.
+Jobs are split by how much they need you. Ready jobs can go through on their own. Ones that may show a captcha get their own tab, so you know when to stay close.
+A new question? Answer it once. Or let Post It answer from your own info. If it isn't sure, it asks.
+Then it types out each form. When a form checks for a real person, it stops and hands over to you.
+Hackathons work the same way. Tap the ones you like, and register for them all together.
+Fellowships get their own list too, with deadlines, sorted by what you can actually apply to.
+And it's private by design. Your profile is encrypted, and your email and phone are hidden from the A.I.
+Next could be college aid. Same idea: answer once, and find the money you qualify for.
+Post It. You choose. It does the typing.
