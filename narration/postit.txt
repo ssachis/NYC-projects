@@ -1,11 +1,11 @@
 Every application asks the same questions. So I built Post It, and I use it for my own internship search.
-Your best matches come first. One tap starts the whole batch, so there are no tabs to open and nothing to retype.
-Jobs are split by how much they need you. Ready jobs can go through on their own. Ones that may show a captcha get their own tab, so you know when to stay close.
-A new question? Answer it once. Or let Post It answer from your own info. If it isn't sure, it asks.
-Then it types out each form. When a form checks for a real person, it stops and hands over to you.
-And these are my real numbers. Over a hundred applications sent. Seventy-six in one day. Seventeen in a single run, in under two minutes.
-Hackathons work the same way. Tap the ones you like, and register for them all together.
-Fellowships get their own list too, with deadlines, sorted by what you can actually apply to.
-And it's private by design. Your profile is encrypted, and your email and phone are hidden from the A.I.
-Next could be college aid. Same idea: answer once, and find the money you qualify for.
-Post It. You choose. It does the typing.
+My best matches come first. One tap starts the whole batch, so there are no tabs to open and nothing to retype.
+Jobs are split by how much they need me. Ready jobs can go through on their own. Ones that may show a captcha get their own tab, so I know when to stay close.
+A new question? I answer it once. Or I let Post It answer from my own info. If it isn't sure, it asks me.
+Then it types out each form. When a form checks for a real person, it stops and hands over to me.
+And it works. I've sent over a hundred applications with it, more than fifty of them in one day. A whole batch takes minutes.
+Hackathons work the same way. I tap the ones I like, and register for them all together.
+Fellowships get their own list too, with deadlines, sorted by what I can actually apply to.
+And it's private by design. My profile is encrypted, and my email and phone are hidden from the A.I.
+Next could be college aid. Same idea: answer once, and find the money I qualify for.
+Post It. I choose. It does the typing.
